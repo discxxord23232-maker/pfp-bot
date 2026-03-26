@@ -1,0 +1,15 @@
+{
+  "name": "discord-profile-preview-bot",
+  "version": "1.0.0",
+  "description": "Bot Discord de preview de photo de profil ou banniere avec discord.js et @napi-rs/canvas",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.67",
+    "discord.js": "^14.21.0",
+    "dotenv": "^16.6.1"
+  }
+}
